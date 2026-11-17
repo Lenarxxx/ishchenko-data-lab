@@ -1,4 +1,4 @@
-DROP TABLE IF EXISTS order_items, orders, products, customers;
+DROP TABLE IF EXISTS order_items, orders, products, customers, categories;
 
 CREATE TABLE customers (
     customer_id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
